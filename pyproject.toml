@@ -18,7 +18,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/wrencanfly/ZenMargin"
+Homepage = "https://github.com/ZenCompute/ZenMargin"
 Paper = "https://arxiv.org/abs/2611.39144"
 
 [tool.setuptools]

@@ -1,7 +1,7 @@
 # ZenMargin
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.39144-b31b1b.svg)](https://arxiv.org/abs/2611.39144)
-[![Project Page](https://img.shields.io/badge/Project-Page-0064E0.svg)](https://wrencanfly.github.io/ZenMargin/)
+[![Project Page](https://img.shields.io/badge/Project-Page-0064E0.svg)](https://zencompute.github.io/ZenMargin/)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![GPU](https://img.shields.io/badge/GPU-Blackwell_SM120-76B900.svg)](#requirements)
 [![CUDA](https://img.shields.io/badge/CUDA-12.8%2B-76B900.svg)](#build-from-source)
@@ -57,7 +57,7 @@ See [Method](docs/method.md) and [Comparison with related kernels](docs/comparis
 ## Quick start
 
 ```bash
-git clone --depth 1 https://github.com/wrencanfly/ZenMargin.git
+git clone --depth 1 https://github.com/ZenCompute/ZenMargin.git
 cd ZenMargin
 ```
 
@@ -117,7 +117,7 @@ The prebuilt binary was compiled from this source using CUDA 13.2 `nvcc` against
 To install ZenMargin as a package into an existing environment (for example the one SGLang runs in), build it against that environment's PyTorch:
 
 ```bash
-pip install --no-build-isolation git+https://github.com/wrencanfly/ZenMargin   # or: pip install --no-build-isolation .
+pip install --no-build-isolation git+https://github.com/ZenCompute/ZenMargin   # or: pip install --no-build-isolation .
 ```
 
 `CUDA_HOME` selects the toolkit; otherwise `/usr/local/cuda` or the pip-installed `nvcc` that PyTorch finds is used. The wheel carries the module built for its Python and a `BUILD_INFO.txt` naming the PyTorch build it links against.
